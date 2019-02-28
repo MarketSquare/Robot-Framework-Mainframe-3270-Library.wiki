@@ -14,6 +14,8 @@ your directory should look like this:<br>
 ├── source<br>
 ├── tests<br>
 ├── \_\_init__.py<br>
+├── Dockerfile<br>
+├── entrypoint.sh<br>
 ├── LICENSE.md<br>
 ├── README.md
 
@@ -32,5 +34,7 @@ your directory should look like this:<br>
 ├── source<br>
 ├── tests<br>
 ├── \_\_init__.py<br>
+├── Dockerfile<br>
+├── entrypoint.sh<br>
 ├── LICENSE.md<br>
 ├── README.md
