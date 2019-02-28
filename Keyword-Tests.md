@@ -1,4 +1,4 @@
-To verify that all Keywords are working after some change in the library, run the keyword tests as follows:
+To verify that all keywords are working after some change in the library, run the keyword tests as follows:
 
 inside the main directory of the library, ex: `C:\Python27\Lib\site-packages\Mainframe3270`
 
