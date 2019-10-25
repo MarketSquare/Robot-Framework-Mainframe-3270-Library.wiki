@@ -1,7 +1,6 @@
 To verify that all keywords are working after some change in the library, run the keyword tests as follows:
 
-inside the main directory of the library, ex: `C:\Python27\Lib\site-packages\Mainframe3270`
+inside the **tests** directory of the library, execute this command for run all tests: `robot mainframe.robot`  
 
-execute this command for all tests: `robot tests`  
-if you want test only the keywords: `robot -i KT tests`  
-or if you want test only the keywords exceptions: `robot -i KET tests`
+**Note:**
+To run all the tests, you will need to create a user in the https://www.pub400.com/ website, this will affect the last test "Test With Login" 
