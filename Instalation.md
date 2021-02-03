@@ -5,6 +5,8 @@ In order to use this library you need to install the [x3270 project](http://x327
 
 The default folder is "C:\Program Files\wc3270" and this needs to be in the PATH of the Environment Variables.
 
+![Environment variavbles](https://github.com/Altran-PT-GDC/Robot-Framework-Mainframe-3270-Library/blob/master/doc/images/environment.PNG) ![path](https://github.com/Altran-PT-GDC/Robot-Framework-Mainframe-3270-Library/blob/master/doc/images/path.PNG)
+
 ## Unix
 
 ### x3270
